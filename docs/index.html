@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пробный РТС проект</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><div class="eyebrow">RTS / УЧЕБНЫЙ ПРОТОТИП</div><h1>Пробный РТС проект</h1><p>Добывай ресурсы, строй казармы и управляй рабочими.</p></header>
+<section class="stats" aria-label="Ресурсы и время"><div><span>Золото</span><strong id="gold">0</strong></div><div><span>Дерево</span><strong id="wood">0</strong></div><div><span>Время</span><strong id="time">0 с</strong></div><div><span>Юниты</span><strong id="count">2</strong></div></section>
+<div class="layout">
+<section class="panel map-panel"><div class="sectionhead"><h2>Карта 6 × 6</h2><span id="status" class="sub">Игра идёт</span></div><div id="board" class="board" aria-label="Карта"></div><div class="legend"><span>🏠 База</span><span>🌲 Дерево</span><span>⛏ Рудник</span><span>👷 Рабочий</span><span>⚔ Солдат</span></div><div class="controls"><button id="pause">Пауза</button><button id="step">+1 секунда</button><button id="reset">Новая игра</button></div><p id="message" role="status" class="message"></p></section>
+<aside class="panel"><h2>Управление</h2><p class="hint">Нажми на рабочего, затем на источник. Он добывает, доставляет и возвращается автоматически.</p><div id="selection" class="selection"></div><div id="actions" class="actions"><button id="build">Построить казарму <small>100 золота · 75 дерева</small></button><button id="produce">Произвести юнита</button><button id="stop">Отменить приказ</button></div><h3>Твои юниты</h3><div id="units" class="units"></div><h3>Источники ресурсов</h3><div id="nodes" class="nodes"></div></aside>
+</div>
+<section class="panel extra"><h2>Сохранение и проверка механик</h2><div class="controls"><button id="save">Сохранить</button><button id="load">Загрузить</button><button id="enemy">Добавить врага</button><button id="hurt">Удар по выбранному (90)</button><button id="destroy">Уничтожить базу</button></div><p class="hint">Враг не нападает сам. Выбери солдата, затем нажми на красное здание. Сохранение хранится в браузере.</p></section>
+<footer>Учебная веб-версия · один шаг за секунду · без внешних библиотек</footer>
+</main>
+<script src="game.js"></script><script src="ui.js"></script>
+</body></html>
